@@ -14,8 +14,8 @@ export const ProjectsSection: React.FC = () => {
       description: 'An interactive 3D WebGL spatial canvas viewport with cursor head-tracking parallax, custom shader particles, and GSAP scroll choreography. Creates the illusion of looking through a glass window into depth.',
       tags: ['Three.js', 'WebGL', 'GSAP', 'React', 'Tailwind'],
       image: '/images/magic-window.jpg',
-      liveUrl: 'file:///C:/Users/samee/.gemini/antigravity/scratch/kantar-3d-website/package.json',
-      githubUrl: 'https://github.com/SIDDHUguts',
+      liveUrl: 'https://github.com/SIDDHUguts/my-portfolio',
+      githubUrl: 'https://github.com/SIDDHUguts/my-portfolio',
       featured: true,
       metrics: '3D Spatial Parallax'
     },
@@ -26,7 +26,7 @@ export const ProjectsSection: React.FC = () => {
       description: 'Generative interactive flower simulation created with TouchDesigner particle vectors and WebGL. Responds to cursor movement and real-time audio frequencies with organic pulsing light petals.',
       tags: ['TouchDesigner', 'GLSL Shaders', 'Generative Art', 'Particle Physics'],
       image: '/images/interactive-flower.jpg',
-      githubUrl: 'https://github.com/SIDDHUguts',
+      githubUrl: 'https://github.com/SIDDHUguts/my-portfolio',
       featured: true,
       metrics: 'Real-Time Generative'
     },
@@ -37,7 +37,7 @@ export const ProjectsSection: React.FC = () => {
       description: 'Real-time holographic depth scanner visualization built in TouchDesigner. Simulates X-ray depth layers with neon cyan wireframes, sensor grid UI nodes, and interactive optical framing.',
       tags: ['TouchDesigner', 'Spatial Sensors', 'Hologram Shader', 'GLSL'],
       image: '/images/xray-touchdesigner.jpg',
-      githubUrl: 'https://github.com/SIDDHUguts',
+      githubUrl: 'https://github.com/SIDDHUguts/my-portfolio',
       featured: true,
       metrics: 'TouchDesigner Sensor'
     },
@@ -48,8 +48,8 @@ export const ProjectsSection: React.FC = () => {
       description: 'A premium iOS-inspired frosted glass Pomodoro focus web application featuring customizable timer modes, ambient particle canvas background, task manager, and audio soundscapes.',
       tags: ['HTML5/CSS3', 'PWA', 'Canvas API', 'JavaScript', 'Glassmorphism'],
       image: '/images/samaniaclabs.jpg',
-      liveUrl: 'file:///C:/Users/samee/.gemini/antigravity/scratch/pomodoro-timer/index.html',
-      githubUrl: 'https://github.com/SIDDHUguts',
+      liveUrl: 'https://github.com/SIDDHUguts/my-portfolio',
+      githubUrl: 'https://github.com/SIDDHUguts/my-portfolio',
       featured: true,
       metrics: 'PWA Web Suite'
     },
